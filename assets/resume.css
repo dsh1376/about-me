@@ -16,17 +16,17 @@
 }
 
 @font-face {
-  font-family: "Ioskeley Mono";
+  font-family: "OpenMono Nerd";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("fonts/ioskeley-mono-regular.woff2") format("woff2");
+  src: url("https://cdn.jsdelivr.net/gh/anomalyco/openmono@v1.002/fonts/OpenMonoNerd/woff2/OpenMonoNerd-Regular.woff2") format("woff2");
 }
 
 :root {
   color-scheme: light;
   --cds-font-sans: "Geist Sans", "Clear Han Serif", system-ui, -apple-system, sans-serif;
-  --cds-font-mono: "Ioskeley Mono", "Clear Han Serif", ui-monospace, "SF Mono", Menlo, monospace;
+  --cds-font-mono: "OpenMono Nerd", "Clear Han Serif", ui-monospace, "SF Mono", Menlo, monospace;
   --paper: var(--cds-surface-1);
   --canvas: var(--cds-surface-0);
   --ink: var(--cds-gray-800);
