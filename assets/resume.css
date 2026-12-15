@@ -3,7 +3,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("fonts/clear-han-serif-regular.woff2") format("woff2");
+  src: url("https://cdn.jsdelivr.net/gh/airinghost/clear-han-serif-subset@d32c8d142f81dd0c203a8b5f149c22a29ad3f769/woff2/clearhanserif.subset.v1.10.standard.woff2") format("woff2");
   unicode-range: U+2E80-9FFF, U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF, U+20000-323AF;
 }
 
